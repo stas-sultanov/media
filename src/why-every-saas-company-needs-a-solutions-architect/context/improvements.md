@@ -227,14 +227,12 @@ Suggested order: 1 → 2 → 3 → 4 → 5. Original high-value subset: SA-02, S
 - **Implemented:** Yes — final process bullet in “How does the SA do this in practice?”.
 - **History:** [Discussion and approval](conversations/2026-10-26-sa-17-operation.md).
 
-## SA-18 — Reviewed editorial revisions
+## SA-18 — Perform a final language pass
 
 - **Block:** 5
-- **Proposal:** Improve the complete article's logic, clarity, flow and English using the later reviewed 14-item list.
-- **Reasoning:** Successive additions created repetition and ambiguous references; the reviewed changes connect the argument while retaining the author's direct voice and substantive positions.
-- **Status / author decision:** Accepted for implementation on 2026-12-29 with the condition that no explanations of Demand or Capability be added.
-- **Constraint:** The complete existing model section and conclusion are identical to the source. No additional Demand/Capability definitions or explanations were introduced.
-- **Agreed replacement text:** The plan was approved rather than individual final sentences. See the [numbered coverage and exact replacements](reviews/2026-12-29-sa-18-numbered-revisions.md).
-- **Implemented:** Yes — 26 replacements mapped to review items 1–14.
-- **History:** Previous SA-18 pass reverted by 5f0dd1b5453493d6c1732653d69c20d3cc74676f; this revision starts from that restored version and follows the later constrained acceptance.
-- **Provenance:** [Request, reviewed list and acceptance](conversations/2026-12-29-sa-18-numbered-revisions.md).
+- **Proposal:** Correct wording and typographical issues, including Infrastructure realtiy → Infrastructure reality.
+- **Reasoning:** Language errors can distract from a senior professional argument. Perform after substantive decisions so editing does not obscure changes in meaning.
+- **Status / author decision:** Proposal; no separate approval recorded.
+- **Agreed replacement text:** Pending; no final wording approved in the supplied discussion.
+- **Implemented:** No.
+
