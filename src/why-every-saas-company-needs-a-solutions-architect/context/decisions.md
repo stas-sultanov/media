@@ -217,3 +217,14 @@ The author asked whether to apply revisions together or as separate commits, acc
 - **Agreed replacement:**
 
 - **Stay through implementation and operation**: ensure what gets delivered still matches that agreed shape and has not been quietly degraded into something unstable, unmaintainable, or unprofitable. Use production feedback and incident findings to refine the solution as it evolves.
+
+## SA-18 — Numbered editorial plan with model-definition constraint — 2026-12-29
+
+- **Status:** Implemented following acceptance of the reviewed 14-item plan.
+- **Context:** The previous blanket SA-18 edit was rolled back at the author’s request. A new numbered proposal list was then discussed.
+- **Author acceptance and condition:** “давай только без уточнений что такое Deman и Capability”. See [discussion](conversations/2026-12-29-sa-18-numbered-revisions.md).
+- **Scope:** Apply the reviewed improvements to logic, clarity, transitions, repetition and English. The existing Demand/Capability model section is identical to the pre-edit source and is not expanded; the agreed conclusion is also retained.
+- **Rationale:** Link the business consequences, ownership gap, SA responsibility and execution process; distinguish external sourcing from mandate and reconcile the CTO discussion with the title-independent SA definition.
+- **Implementation:** 26 exact replacements mapped to items 1–14. See [before/after changes and reasons](reviews/2026-12-29-sa-18-numbered-revisions.md).
+- **Authorization:** Acceptance covers the plan and constraint; this log does not invent individual approval of each replacement sentence.
+- **History:** This is a new revision from the post-rollback version. The earlier edit and its revert remain in Git history.

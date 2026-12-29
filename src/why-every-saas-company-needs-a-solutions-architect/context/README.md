@@ -12,6 +12,8 @@ Read [decisions](decisions.md) and [improvements](improvements.md) before changi
 - [SA-06 mentoring and experience decision](conversations/2026-10-26-sa-06-mentoring-and-experience.md): shortened mentor sentence, removal of repeated promotion wording, continuous experience enumeration and author approval on 2026-10-26.
 - [SA-07 consulting caveat decision](conversations/2026-10-26-sa-07-consulting-exception-skipped.md): proposed exception, reconsideration and author decision to skip it on 2026-10-26.
 - [SA-08 experience requirements decision](conversations/2026-10-26-sa-08-depth-and-breadth.md): agreed explanation of depth, production responsibility and breadth behind the existing year requirements; author approval on 2026-10-26.
+- [SA-18 reviewed editorial plan](conversations/2026-12-29-sa-18-numbered-revisions.md): later numbered review, author acceptance and the constraint against adding Demand/Capability explanations.
+- [SA-18 exact editorial changes](reviews/2026-12-29-sa-18-numbered-revisions.md): mapping to all 14 reviewed items, before/after wording, reasons and verification.
 - [Publication comparison](../materials/devto-comparison-2026-10-25.md): comparison against retrieved DEV rendered text.
 - The backlog preserves SA-01 through SA-18; proposals are not blanket-approved.
 
