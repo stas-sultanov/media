@@ -13,6 +13,8 @@ The symptoms are familiar:
 - Infrastructure costs far exceed initial estimates, eating into profit margins or wiping out the savings the business expected.
 - Supporting the IT solution and fixing bugs take more time and money than anticipated, leaving less of both for the changes the business needs.
 
-What frustrates business leaders is that they can invest heavily in development, hire top engineers, and put sound processes in place, yet still face the same problems year after year.
+At best, those who invested in the IT solution see a lower return than they expected. Often, the consequences are more serious: rising costs erode profits, and repeated failures drive customers away. When the IT solution forms the foundation of the business, these problems can threaten the company’s survival.
 
-This isn’t bad luck. It’s a structural issue that won’t fix itself.
+This can happen even when a company invests heavily in development, hires top engineers, and puts sound processes in place.
+
+When the same problems keep coming back, it’s rarely a matter of bad luck. More often, they’re the predictable result of a series of decisions that seemed perfectly reasonable in isolation.
