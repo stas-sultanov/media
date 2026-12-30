@@ -2,7 +2,7 @@ Today, many companies invest in developing IT solutions that support their busin
 
 For that investment to pay off, companies expect both initial development and subsequent changes to be cost-effective. They also expect their IT solutions to run reliably and be inexpensive to operate.
 
-All too often, however, the IT solutions they build fall far short of those expectations. The symptoms are familiar:
+All too often, however, the IT solutions they build fall far short of those expectations:
 
 - Development takes longer than planned, driving up costs and delaying the return on investment.
 - Frequent failures of the IT solution disrupt the company’s day-to-day operations or leave customers unable to use the services they rely on.
