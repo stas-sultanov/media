@@ -17,4 +17,10 @@ At best, investors are disappointed because the IT solution fails to deliver the
 
 This can happen even when a company invests heavily in development, hires top engineers, and puts sound processes in place.
 
-When the same problems keep coming back, it’s rarely a matter of bad luck. More often, they’re the predictable result of a series of decisions that seemed perfectly reasonable in isolation.
+When the same problems keep coming back, it’s rarely a matter of bad luck. The root cause is often a steady stream of poor decisions made throughout the life of the IT solution.
+
+During design, the team decides how much flexibility the IT solution will need as business requirements change. As development progresses, the team weighs the time a shortcut could save today against the cost of undoing it later. As launch approaches, the business must decide which risks to accept and which justify delaying the rollout. Once the IT solution is in production, the team must decide whether to fix the underlying causes of recurring failures or keep working around them.
+
+Under pressure to deliver, even experienced teams can underestimate the long-term cost of a decision whose benefits are immediately apparent. That cost may take months or even years to surface. By then, other decisions may already depend on the original one, making it difficult and expensive to reverse.
+
+In hindsight, it’s often easy to see which decisions were wrong. Making the right decisions at the time is far more difficult.
