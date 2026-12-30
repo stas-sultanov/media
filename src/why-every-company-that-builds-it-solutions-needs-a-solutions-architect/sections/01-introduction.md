@@ -9,7 +9,7 @@ All too often, however, the IT solutions they build fall far short of those expe
 - Infrastructure costs far exceed initial estimates, eating into profit margins or wiping out the savings the company expected.
 - Supporting the IT solution and fixing bugs take more time and money than anticipated, leaving less of both for the changes the company needs.
 
-At best, the company’s investors are disappointed because the IT solution fails to deliver the expected return. In more serious cases, the company loses money and customers, weakening its competitive position. When the IT solution forms the foundation of the business, the company’s very survival may be at stake.
+At best, these problems leave the company’s investors disappointed. Often, however, the company loses money and customers, weakening its competitive position. In the worst cases, these problems can put the company out of business.
 
 What makes this particularly frustrating is that companies can face the same problems even when they have top engineers, the best tools, and well-established development processes in place from day one.
 
