@@ -15,7 +15,7 @@ What makes this particularly frustrating is that companies can face the same pro
 
 So why do these problems persist?
 
-What looks like bad luck is often the result of a series of poor decisions made as a company designs, develops, deploys, and operates its IT solution.
+What looks like bad luck is often the result of a series of suboptimal or simply bad decisions made as a company designs, develops, deploys, and operates its IT solution.
 
 When a company is under pressure to meet a deadline or deliver on a business commitment, a quick win may be exactly what it needs. In the rush to deliver, however, even experienced engineers can overlook the medium- and long-term consequences of a decision. Others may simply lack the experience to anticipate them.
 
