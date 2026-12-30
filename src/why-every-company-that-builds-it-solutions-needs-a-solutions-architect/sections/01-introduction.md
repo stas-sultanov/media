@@ -11,14 +11,14 @@ All too often, however, the IT solutions they build fall far short of those expe
 
 At best, these problems leave the company’s investors disappointed. Often, however, the company loses money and customers, weakening its competitive position. In the worst cases, these problems can put the company out of business.
 
-What makes this particularly frustrating is that companies can face the same problems even when they have top engineers, the best tools, and well-established development processes in place from day one.
+Even companies with top engineers, the best tools, and well-established development processes in place from day one can face the same problems.
 
-So why do these problems persist?
+So why does this keep happening?
 
-What looks like bad luck is often the result of a series of suboptimal or simply bad decisions made as a company designs, develops, deploys, and operates its IT solution.
+The root cause is often a steady stream of suboptimal or simply bad decisions made as a company designs, develops, deploys, and operates its IT solution.
 
-When a company is under pressure to meet a deadline or deliver on a business commitment, a quick win may be exactly what it needs. In the rush to deliver, however, even experienced engineers can overlook the medium- and long-term consequences of a decision. Others may simply lack the experience to anticipate them.
+Under pressure to deliver, even experienced teams may favor quick wins. A decision that helps one team meet a deadline can make the IT solution less reliable or more expensive to operate. The trouble starts when no one is responsible for weighing those consequences against the immediate gain.
 
-By the time those consequences become apparent, engineers may have built other parts of the IT solution around the original decision. Reversing it can mean reworking those parts as well, making the mistake far more expensive to correct. As the costs and delays add up, a handful of seemingly isolated problems can turn into an avalanche.
+As the IT solution evolves, new decisions build on earlier ones, making past mistakes increasingly difficult and expensive to correct. Over time, their consequences accumulate, turning a handful of seemingly isolated problems into an avalanche.
 
 From the outside, the fix seems obvious: “Just start making optimal decisions.” In reality, it isn’t that simple.
