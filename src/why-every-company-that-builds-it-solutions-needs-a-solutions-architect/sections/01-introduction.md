@@ -15,7 +15,7 @@ The symptoms are familiar:
 
 At best, investors are disappointed because the IT solution fails to deliver the return they expected. Often, the consequences are more serious: rising costs erode profits, and repeated failures drive customers away. When the IT solution forms the foundation of the business, these problems can threaten the company’s survival.
 
-This can happen even when a company invests heavily in development, hires top engineers, and puts sound processes in place.
+Hiring top engineers, buying the best tools, and fine-tuning development processes won’t solve these problems on their own.
 
 When the same problems keep coming back, it’s rarely a matter of bad luck. The root cause is often a steady stream of poor decisions made throughout the life of the IT solution.
 
