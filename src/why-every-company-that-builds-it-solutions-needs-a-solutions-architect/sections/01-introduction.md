@@ -17,8 +17,8 @@ So why does this keep happening?
 
 The root cause is often a steady stream of suboptimal or simply bad decisions made as a company designs, develops, deploys, and operates its IT solution.
 
-Under pressure to deliver, even experienced teams may favor quick wins. A decision that helps one team meet a deadline can make the IT solution less reliable or more expensive to operate.
+Teams can overlook key factors for many reasons, from business pressure to a lack of expertise. As a result, they may make decisions without fully understanding the medium-term consequences, let alone the long-term ones.
 
-As the IT solution evolves, new decisions build on earlier ones, making past mistakes increasingly difficult and expensive to correct. Over time, their consequences accumulate, turning a handful of seemingly isolated problems into an avalanche.
+Each decision may seem reasonable on its own. Yet as one decision builds on another, the consequences can compound and eventually trigger an avalanche of problems.
 
 From the outside, the fix seems obvious: “Just start making optimal decisions.” In reality, it isn’t that simple.
