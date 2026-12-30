@@ -1,10 +1,10 @@
-Today, many companies develop IT solutions that support their core business or form the basis of the products and services they sell.
+Today, many companies develop IT solutions that support their business or form its very foundation.
 
-In either case, the company invests in development with a clear expectation: the IT solution should generate a profit, reduce costs, or both.
+In either case, they expect their IT solutions to generate a profit, reduce costs, or both.
 
-The company also expects the IT solution to run reliably, cost little to operate, and accommodate changing requirements without expensive rework.
+Given how much they invest, companies also expect IT solutions to be cost-effective to develop and adapt, reliable in day-to-day use, and inexpensive to operate.
 
-All too often, however, the very IT solution meant to solve business problems ends up creating new ones.
+All too often, however, the IT solutions they build fall far short of those expectations.
 
 The first signs can appear during development, when costs exceed the original budget and delivery dates become harder to predict. Once the IT solution goes live, outages and poor performance can disrupt day-to-day operations. Infrastructure bills can eat into profit margins or wipe out the savings the business was counting on.
 
