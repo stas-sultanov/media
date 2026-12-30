@@ -17,10 +17,12 @@ At best, investors are disappointed because the IT solution fails to deliver the
 
 Hiring top engineers, buying the best tools, and fine-tuning development processes won’t solve these problems on their own.
 
-When the same problems keep coming back, it’s rarely a matter of bad luck. The root cause is often a steady stream of poor decisions made throughout the life of the IT solution.
+When the same problems keep coming back, it’s rarely a matter of bad luck.
 
-During design, the team decides how much flexibility the IT solution will need as business requirements change. As development progresses, the team weighs the time a shortcut could save today against the cost of undoing it later. As launch approaches, the business must decide which risks to accept and which justify delaying the rollout. Once the IT solution is in production, the team must decide whether to fix the underlying causes of recurring failures or keep working around them.
+The root cause is a steady stream of suboptimal, often simply bad, decisions made throughout the lifecycle of the IT solution.
 
-Under pressure to deliver, even experienced teams can underestimate the long-term cost of a decision whose benefits are immediately apparent. That cost may take months or even years to surface. By then, other decisions may already depend on the original one, making it difficult and expensive to reverse.
+Business pressure, tight deadlines, or simply a lack of expertise can lead engineers to favor quick wins with little thought for the medium-term consequences, let alone the long-term ones.
 
-In hindsight, it’s often easy to see which decisions were wrong. Making the right decisions at the time is far more difficult.
+Sooner or later, those consequences catch up with the business. They compound as one decision builds on another, turning a few seemingly isolated problems into an avalanche.
+
+From the outside, the fix seems obvious: “Just start making optimal decisions.” In reality, it isn’t that simple.
